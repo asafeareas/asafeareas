@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="530px" font-size="16px">
+<style>
+@font-face {
+src: local('Consolas'), local('Consolas Bold');
+font-family: 'ConsolasFallback';
+font-display: swap;
+-webkit-size-adjust: 109%;
+size-adjust: 109%;
+}
+.key {fill: #ffa657;}
+.value {fill: #a5d6ff;}
+.addColor {fill: #3fb950;}
+.delColor {fill: #f85149;}
+.cc {fill: #616e7f;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="985px" height="530px" fill="#161b22" rx="15"/>
+<text x="15" y="30" fill="#c9d1d9" class="ascii">
+<tspan x="15" y="30">               l|!!!|;jM%@@</tspan>
+<tspan x="15" y="50">           !',,''',......,!p</tspan>
+<tspan x="15" y="70">         j;;,,'::',,!.,'''::;</tspan>
+<tspan x="15" y="90">        |'.'..,':''.|..,':!;:m</tspan>
+<tspan x="15" y="110">       !',.,..,:,,,.....,!:::'</tspan>
+<tspan x="15" y="130">       !,.....,:,,.':.''''',:,|</tspan>
+<tspan x="15" y="150">       ;,......','lpj|!!'.',..|</tspan>
+<tspan x="15" y="170">        ,....,!p%@Mm%MHMgl,,,'j</tspan>
+<tspan x="15" y="190">        :.lj|!;:;j%Hg|;!|pm!,|</tspan>
+<tspan x="15" y="210">        @|gplj;k|'%@j!|;pp%mH</tspan>
+<tspan x="15" y="230">        @%gg%mpgkjgH%ggg%HHH</tspan>
+<tspan x="15" y="250">         @%g%%g%jmHHggMMHHH@</tspan>
+<tspan x="15" y="270">          @%ggggklkmm%MMMM@</tspan>
+<tspan x="15" y="290">           Hggpk|jjppg%MM@</tspan>
+<tspan x="15" y="310">            mjmgjjjkpgMM@</tspan>
+<tspan x="15" y="330">            %l;p%MMHMMp%@</tspan>
+<tspan x="15" y="350">           @ggk||lkppk%H@</tspan>
+<tspan x="15" y="370">         @%gpp%pppmgg%MM@@</tspan>
+<tspan x="15" y="390">     ,..@Mmgmpmgmmg%%%%%MH@,,'</tspan>
+<tspan x="15" y="410">',,,,,,.:MHM%gpHggggMMMH@k'.,'''''</tspan>
+<tspan x="15" y="430">,,,,,,,,..,;|jgH@@H%Mj|;,.,'''''',,'':</tspan>
+<tspan x="15" y="450">,,,,,,,,,,,,,.........,,,,,,,,,,,,,,,,</tspan>
+<tspan x="15" y="470">,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,</tspan>
+<tspan x="15" y="490">,,,,,,,,,,,,,',,,,,,,,,,,,,,,,,,,,,,,,</tspan>
+<tspan x="15" y="510">,,,,,,,,,,,,'',,,,,,,,,,,,,,,,,',,,,,,</tspan>
+</text>
+<text x="390" y="30" fill="#c9d1d9">
+<tspan x="390" y="30">asafe@areas -———————————————————————————————————————————-—-</tspan>
+<tspan x="390" y="50"><tspan class="cc">. </tspan><tspan class="key">Role</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">AI &amp; Data Engineer</tspan></tspan>
+<tspan x="390" y="70"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">Vitória da Conquista, BA - Brazil</tspan></tspan>
+<tspan x="390" y="90"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">AI Agents &amp; Data Systems</tspan></tspan>
+<tspan x="390" y="110"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">VSCode, Jupyter</tspan></tspan>
+<tspan x="390" y="130" class="cc">. </tspan>
+<tspan x="390" y="150"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">Python</tspan></tspan>
+<tspan x="390" y="170"><tspan class="cc">. </tspan><tspan class="key">Data</tspan>.<tspan class="key">Engineering</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">NumPy, Pandas</tspan></tspan>
+<tspan x="390" y="190"><tspan class="cc">. </tspan><tspan class="key">AI</tspan>.<tspan class="key">Models</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">PyTorch, LLMs, RAG</tspan></tspan>
+<tspan x="390" y="210"><tspan class="cc">. </tspan><tspan class="key">AI</tspan>.<tspan class="key">Orchestration</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">LangGraph, MCP, AI Agents</tspan></tspan>
+<tspan x="390" y="230"><tspan class="cc">. </tspan><tspan class="key">Systems</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">Intelligent Automations</tspan></tspan>
+<tspan x="390" y="250" class="cc">. </tspan>
+<tspan x="390" y="270"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Portuguese, English</tspan></tspan>
+<tspan x="390" y="310">- Contact -—————————————————————————————————————————————-—-</tspan>
+<tspan x="390" y="330"><tspan class="cc">. </tspan><tspan class="key">Email</tspan>.<tspan class="key">Personal</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">asafedorea12@gmail.com</tspan></tspan>
+<tspan x="390" y="350"><tspan class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> ..................................... </tspan><tspan class="value">@asafeareas</tspan></tspan>
+<tspan x="390" y="370"><tspan class="cc">. </tspan><tspan class="key">User</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">Asafe Dorea Arêas</tspan></tspan>
+<tspan x="390" y="410">- GitHub Stats -————————————————————————————————————————-—-</tspan>
+<tspan x="390" y="430"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">1</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">0</tspan></tspan>
+<tspan x="390" y="450"><tspan class="cc">. </tspan><tspan class="key">Followers</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">14</tspan> | <tspan class="key">Following</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">7</tspan></tspan>
+<tspan x="390" y="470"><tspan class="cc">. </tspan><tspan class="key">Status</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">Building AI &amp; Data Systems</tspan><tspan class="addColor"> ++</tspan></tspan>
+<tspan x="390" y="510" class="cc">asafe@areas:~$ <tspan class="addColor">python</tspan> <tspan class="value">run_agents.py --mode=production</tspan></tspan>
+</text>
+</svg>
